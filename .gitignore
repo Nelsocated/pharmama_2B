@@ -1,3 +1,6 @@
 .vercel
 .env*.local
 .claude/
+
+# Formative 1 test doc (kept out of the repo)
+f1-docs/
