@@ -10,7 +10,8 @@
     "start": "nest start",
     "start:dev": "nest start --watch",
     "start:debug": "nest start --debug --watch",
-    "start:prod": "node dist/main"
+    "start:prod": "node dist/main",
+    "seed": "tsc prisma/seed.ts --outDir dist/seed --module nodenext --moduleResolution nodenext --target ES2023 --esModuleInterop --skipLibCheck && node dist/seed/prisma/seed.js"
   },
   "dependencies": {
     "@nestjs/common": "^11.0.1",
